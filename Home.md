@@ -5,21 +5,21 @@ Summary:- This library will enable you to render a custom Native in-app(Example 
 Instructions :- 
 Scenario 1 :- 
 1> Create a Native display campaign in which you will need to ensure that 3 values are passed as custom key value pairs
- 1.a> **template** - values can be true or false
- 1.b> **title** - your message title
- 1.c> **message** - your message what you would want to show.
- 1.d> **custom** - this can be either of one. i.e rating and layout. This can be customised as a user property
+*  1.a> **template** - values can be true or false
+*  1.b> **title** - your message title
+*  1.c> **message** - your message what you would want to show.
+*  1.d> **custom** - this can be either of one. i.e rating and layout. This can be customised as a user property
 if rating is sent then we will show the **Rating Layout** and if layout is sent then we will show the **Two Input Button Layout** in-app.
 
 Scenario 2 :- 
 2> Create a native display campaign in which you will need to ensure that 6 values are present as custom key value pairs
 
- 2.a> **template** - values can be true or false
- 2.b> **title** - your message title
- 2.c> **message** - your message what you would want to show.
- 2.d> **custom** - this can be either of one. i.e rating and layout. This can be customised as a user property
- 2.e> **inputitle1** - this will be title that you would want to show adjacent to the 1st input box
- 2.f> **inputitle2** - this will be title that you would want to show adjacent to the 2nd input box
+*  2.a> **template** - values can be true or false
+*  2.b> **title** - your message title
+*  2.c> **message** - your message what you would want to show.
+*  2.d> **custom** - this can be either of one. i.e rating and layout. This can be customised as a user property
+*  2.e> **inputitle1** - this will be title that you would want to show adjacent to the 1st input box
+*  2.f> **inputitle2** - this will be title that you would want to show adjacent to the 2nd input box
 
 How to build the campaign- 
 
