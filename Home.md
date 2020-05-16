@@ -23,7 +23,7 @@ Scenario 2 :-
 
 How to build the campaign- 
 
-Sample screenshot for scenario 1 :- ![Screenshot 1](https://drive.google.com/file/d/1h0UHf7puvh0LfqyQuj42NJqPTcwoEHs2/view?usp=sharing)
+Sample screenshot for scenario 1 :- ![Screenshot 1]([screenshot](https://drive.google.com/file/d/1h0UHf7puvh0LfqyQuj42NJqPTcwoEHs2/view?usp=sharing))
 
 Sample screenshot for scenario 2 : -
 ![Screenshot](https://drive.google.com/file/d/1E90eroT0jKnNR3kaH7vHNRIhpZnQ2Hi5/view?usp=sharing)
