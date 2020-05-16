@@ -8,7 +8,7 @@ Scenario 1 :-
 *  1.a> **template** - values can be true or false
 *  1.b> **title** - your message title
 *  1.c> **message** - your message what you would want to show.
-*  1.d> **custom** - this can be either of one. i.e rating and layout. This can be customised as a user property
+*  1.d> **custom** - this can be either of one. i.e rating or layout. This can be customised as a user property
 if rating is sent then we will show the **Rating Layout** and if layout is sent then we will show the **Two Input Button Layout** in-app.
 
 Scenario 2 :- 
@@ -23,13 +23,30 @@ Scenario 2 :-
 
 How to build the campaign- 
 
-Sample screenshot for scenario 1 :- ![Screenshot 1]([screenshot](https://drive.google.com/file/d/1h0UHf7puvh0LfqyQuj42NJqPTcwoEHs2/view?usp=sharing))
+Sample screenshot for scenario 1 :- [Screenshot](https://drive.google.com/file/d/1h0UHf7puvh0LfqyQuj42NJqPTcwoEHs2/view?usp=sharing)
 
-Sample screenshot for scenario 2 : -
-![Screenshot](https://drive.google.com/file/d/1E90eroT0jKnNR3kaH7vHNRIhpZnQ2Hi5/view?usp=sharing)
+Sample screenshot for scenario 2 : - [screenshot 2](https://drive.google.com/file/d/1E90eroT0jKnNR3kaH7vHNRIhpZnQ2Hi5/view?usp=sharing)
 
 
 Functionality - Once the campaign is created your selected will be rendered as per selected.
+
+Code journey - 
+1> We check for the status of the activity that is currently active.
+
+2> We fetch the native display units in a class in our library called displayunits.java. 
+Here we check for 2 things.
+* What is the status of the template. Can be either true or false
+* What is the type of layout to be shown . Can be either rating or layout
+
+Once we get the above requirements we pass the data to the respective classes for rendering and recording the user actions.
+
+3> Rating Layout 
+* We render the layout using CleverTap's intent launcher
+* Capture the data and send it to CT.
+
+4> input layout
+* We render the layout using CleverTap's intent launcher
+* Capture the data and send it to CT. Here the user can select to send the data a user property or an event
 
 Scenario 1 - Add screen recording here.
 
