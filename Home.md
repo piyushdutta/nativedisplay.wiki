@@ -29,7 +29,7 @@ Sample screenshot for scenario 1 :- [Screenshot](https://drive.google.com/file/d
 Sample screenshot for scenario 2 : - [screenshot 2](https://drive.google.com/file/d/1XSkT32HbvqSiSQcvYJMMxxkemAYUeoNg/view?usp=sharing)
 
 
-Functionality - Once the campaign is created your selected will be rendered as per selected.
+**Functionality** - Once the campaign is created your selected will be rendered as per selected.
 
 Code journey - 
 1> We check for the status of the activity that is currently active using the callback ([CleverTap API](https://developer.clevertap.com/docs/android-quickstart-guide#section-step-4-initialize-the-clever-tap-sdk)).
