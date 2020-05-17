@@ -32,7 +32,7 @@ Sample screenshot for scenario 2 : - [screenshot 2](https://drive.google.com/fil
 Functionality - Once the campaign is created your selected will be rendered as per selected.
 
 Code journey - 
-1> We check for the status of the activity that is currently active.
+1> We check for the status of the activity that is currently active using the callback ([CleverTap API](https://developer.clevertap.com/docs/android-quickstart-guide#section-step-4-initialize-the-clever-tap-sdk)).
 
 2> We fetch the native display units in a class in our library called displayunits.java. 
 Here we check for 2 things.
