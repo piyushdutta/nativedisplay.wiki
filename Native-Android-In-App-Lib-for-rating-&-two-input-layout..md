@@ -1,4 +1,4 @@
-Welcome to the custom project 4!
+Welcome to CleverTap!
 
 Summary:- This library will enable you to render a custom Native in-app(Example record a NPS score) and record that data on the clevertap profile.
 
